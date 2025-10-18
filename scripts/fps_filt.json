@@ -1,0 +1,1457 @@
+[
+  {
+    "file": "1442123---product-edition.e2e.spec.txt",
+    "line": "   12:1   warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "jest.setTimeout(15000)"
+  },
+  {
+    "file": "1442123---product-edition.e2e.spec.txt",
+    "line": "   48:15  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "        await page.click(editProductButtonSelector)"
+  },
+  {
+    "file": "1442123---product-edition.e2e.spec.txt",
+    "line": "   64:15  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "        await page.click(modalCloseButton)"
+  },
+  {
+    "file": "1442123---product-edition.e2e.spec.txt",
+    "line": "   77:15  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "        await page.click(editProductButtonSelector)"
+  },
+  {
+    "file": "1442123---product-edition.e2e.spec.txt",
+    "line": "   85:15  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "        await page.click(modalCloseButton)"
+  },
+  {
+    "file": "1442123---product-edition.e2e.spec.txt",
+    "line": "   95:15  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "        await page.click(editProductButtonSelector)"
+  },
+  {
+    "file": "1442123---product-edition.e2e.spec.txt",
+    "line": "  103:15  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "        await page.click(confirmButtonSelector)"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "   19:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(BASE_URI);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "   55:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/SingleSearchable.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "   76:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/SingleSearchable.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "   84:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.click(\"[data-test-id=selectContainer]\");"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "   95:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/SingleSearchable.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  105:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.click(\"[data-test-id=selectContainer]\");"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  120:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/NativeSingle.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  128:5   warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "    expect(selectedIndex).toBe(1);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  134:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/NativeSingle.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  144:5   warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "    expect(selectedIndex).toBe(4);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  150:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/NativeSingle.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  171:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/SingleSearchable.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  192:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/Single.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  207:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/SingleSearchable.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  222:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/Single.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  237:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/SingleSearchable.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  263:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/SingleSearchable.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  278:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/Single.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  295:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/SingleSearchable.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  296:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.click(\"[data-test-id=selectContainer]\");"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  317:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/Single.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  318:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.click(\"[data-test-id=selectContainer]\");"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  341:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/SingleSearchable.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  352:5   warning  Do not use implicit timeouts, use waitFor on the element you want to await                                           plugin/pw-wait-for-timeout",
+    "code": "    await page.waitForTimeout(100);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  364:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/SingleSearchable.elm`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  386:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${OPTIMIZED_BASE_URI}`);"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  405:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${OPTIMIZED_BASE_URI}`);"
+  },
+  {
+    "file": "179f51f---utils.txt",
+    "line": "  15:13  warning  No await on Playwright function           plugin/pw-no-await",
+    "code": "            Array.from(document.querySelectorAll(_selector))"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   122:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('.e2e-settings-file .e2e-save-toolbar-save')"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   147:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('.e2e-create-access-token-submit')"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   211:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('.e2e-update-external-service-button')"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   221:17  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                (await driver.page.waitForSelector("
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   359:13  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "            expect(currentThemes).toHaveLength(1)"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   360:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('.e2e-user-nav-item-toggle')"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   385:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click(selector)"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   405:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click(selector)"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   410:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click(selector)"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   431:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('.tree__row-icon')"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   448:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('.tree__row-label')"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   476:17  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "                expect(await driver.page.evaluate(() => document.querySelectorAll('.tree__row').length)).toEqual(1)"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   492:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('.tree')"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   743:27  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                    await driver.page.click('[data-e2e-tab=\"symbols\"]')"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   745:27  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                    await driver.page.click(`.filtered-connection__nodes li:nth-child(${index + 1}) a`)"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   857:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('#repo-rev-popover')"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   859:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('.revisions-popover .tab-bar__tab:nth-child(2)')"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   861:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('a.git-ref-node[href*=\"0.1.0\"]')"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   948:25  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "                        jest.setTimeout(120000)"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "  1105:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('.e2e-file-match-children-item')"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "  1122:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('.search-button')"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "  1150:13  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "            expect(tabs.length).toEqual(5)"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "  1156:13  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "            expect(activeTab).toEqual(1)"
+  },
+  {
+    "file": "3368362---highlight-iframe.test.txt",
+    "line": "  45:8  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "\tawait devtools.hover('[data-name=\"Display\"]');"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   518:25  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "                        response.sendStatus(200)"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   529:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('[data-testid=\"test-getting-started-btn\"]')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   643:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('[data-testid=\"wildcard-tab-list\"] [data-testid=\"wildcard-tab\"]:nth-child(2)')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   647:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('[data-testid=\"wildcard-tab-list\"] [data-testid=\"wildcard-tab\"]:nth-child(3)')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   674:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-abort-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   674:69  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-abort-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   686:21  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                    driver.page.click('.test-batches-delete-btn'),"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   888:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('.test-batches-expand-preview')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   896:21  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                    driver.page.click('.test-batches-confirm-apply-btn'),"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   933:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('.test-batches-close-changesets-checkbox')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   944:21  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                    driver.page.click('.test-batches-confirm-close-btn'),"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "  1018:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('.test-code-host-connection-node-btn-add')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "  1024:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('.test-add-credential-modal-submit')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "  1030:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('.test-code-host-connection-node-btn-remove')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "  1034:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('.test-remove-credential-modal-submit')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   518:25  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "                        response.sendStatus(200)"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   529:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('[data-testid=\"test-getting-started-btn\"]')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   518:25  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "                        response.sendStatus(200)"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   529:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('[data-testid=\"test-getting-started-btn\"]')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   518:25  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "                        response.sendStatus(200)"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   529:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('[data-testid=\"test-getting-started-btn\"]')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   638:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('.test-batches-expand-changeset')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   518:25  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "                        response.sendStatus(200)"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   529:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('[data-testid=\"test-getting-started-btn\"]')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   638:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('.test-batches-expand-changeset')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   643:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('[data-testid=\"wildcard-tab-list\"] [data-testid=\"wildcard-tab\"]:nth-child(2)')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   518:25  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "                        response.sendStatus(200)"
+  },
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  352:5   warning  Do not use implicit timeouts, use waitFor on the element you want to await                                           plugin/pw-wait-for-timeout",
+    "code": "    await page.waitForTimeout(100);"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   529:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('[data-testid=\"test-getting-started-btn\"]')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   638:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('.test-batches-expand-changeset')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   643:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('[data-testid=\"wildcard-tab-list\"] [data-testid=\"wildcard-tab\"]:nth-child(2)')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   647:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('[data-testid=\"wildcard-tab-list\"] [data-testid=\"wildcard-tab\"]:nth-child(3)')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   518:25  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "                        response.sendStatus(200)"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   529:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('[data-testid=\"test-getting-started-btn\"]')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   638:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('.test-batches-expand-changeset')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   643:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('[data-testid=\"wildcard-tab-list\"] [data-testid=\"wildcard-tab\"]:nth-child(2)')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   647:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('[data-testid=\"wildcard-tab-list\"] [data-testid=\"wildcard-tab\"]:nth-child(3)')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   518:25  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "                        response.sendStatus(200)"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   529:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('[data-testid=\"test-getting-started-btn\"]')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   638:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('.test-batches-expand-changeset')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   643:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('[data-testid=\"wildcard-tab-list\"] [data-testid=\"wildcard-tab\"]:nth-child(2)')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   647:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('[data-testid=\"wildcard-tab-list\"] [data-testid=\"wildcard-tab\"]:nth-child(3)')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   674:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-abort-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   674:69  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-abort-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   518:25  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "                        response.sendStatus(200)"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   529:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('[data-testid=\"test-getting-started-btn\"]')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   638:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('.test-batches-expand-changeset')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   643:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('[data-testid=\"wildcard-tab-list\"] [data-testid=\"wildcard-tab\"]:nth-child(2)')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   647:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('[data-testid=\"wildcard-tab-list\"] [data-testid=\"wildcard-tab\"]:nth-child(3)')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   674:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-abort-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   674:69  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-abort-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   686:21  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                    driver.page.click('.test-batches-delete-btn'),"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   518:25  warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "                        response.sendStatus(200)"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   529:19  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "            await driver.page.click('[data-testid=\"test-getting-started-btn\"]')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   638:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('.test-batches-expand-changeset')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   643:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('[data-testid=\"wildcard-tab-list\"] [data-testid=\"wildcard-tab\"]:nth-child(2)')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   647:23  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await driver.page.click('[data-testid=\"wildcard-tab-list\"] [data-testid=\"wildcard-tab\"]:nth-child(3)')"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   674:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-abort-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   674:69  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-abort-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   686:21  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "                    driver.page.click('.test-batches-delete-btn'),"
+  },
+  {
+    "file": "42f242a---view-items.test.txt",
+    "line": "   66:13  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "      await page.click(fullscreenButton);"
+  },
+  {
+    "file": "42f242a---view-items.test.txt",
+    "line": "   69:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.click(zoomInButton);"
+  },
+  {
+    "file": "42f242a---view-items.test.txt",
+    "line": "   84:13  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "      await page.click(toggleInfoDesktop);"
+  },
+  {
+    "file": "42f242a---view-items.test.txt",
+    "line": "  101:13  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "      await page.click(toggleInfoMobile);"
+  },
+  {
+    "file": "42f242a---view-items.test.txt",
+    "line": "  122:13  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "      await page.click(downloadsButton);"
+  },
+  {
+    "file": "42f242a---view-items.test.txt",
+    "line": "  198:15  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "        await page.click('text=\"Show info\"');"
+  },
+  {
+    "file": "42f242a---view-items.test.txt",
+    "line": "  200:13  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "      await page.click('text=\"Licence and credit\"');"
+  },
+  {
+    "file": "42f242a---view-items.test.txt",
+    "line": "  213:13  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "      await page.click(rotateButton);"
+  },
+  {
+    "file": "42f242a---view-items.test.txt",
+    "line": "  233:13  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "      await page.click('text=\"Volumes\"');"
+  },
+  {
+    "file": "42f242a---view-items.test.txt",
+    "line": "  255:13  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "      await page.click(nextManifestLinkSelector);"
+  },
+  {
+    "file": "42f242a---view-items.test.txt",
+    "line": "  290:15  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "        await page.click('text=\"Show info\"');"
+  },
+  {
+    "file": "42f242a---view-items.test.txt",
+    "line": "  292:13  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "      await page.click('css=body >> text=\"Contents\"');"
+  },
+  {
+    "file": "42f242a---view-items.test.txt",
+    "line": "  294:13  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "      await page.click('text=\"Title Page\"');"
+  },
+  {
+    "file": "472e500---highlight-iframe.test.txt",
+    "line": "  13:8  warning  Use locators for test actions rather than page object                   plugin/p-no-actions-on-page",
+    "code": "\tawait devtools.hover('[data-testid=\"tree-item\"][data-name=\"Counter\"]');"
+  },
+  {
+    "file": "7ac49a3---pizzeria-view-pizzeria-data.spec.txt",
+    "line": "  12:1   warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "jest.setTimeout(15000)"
+  },
+  {
+    "file": "865e67f---virtualizationWithScrollContainer.integration.txt",
+    "line": "  11:11  warning  Use locators for test actions rather than page object                       plugin/p-no-actions-on-page",
+    "code": "    await page.goto("
+  },
+  {
+    "file": "865e67f---virtualizationWithScrollContainer.integration.txt",
+    "line": "  38:11  warning  Use locators for test actions rather than page object                       plugin/p-no-actions-on-page",
+    "code": "    await page.goto("
+  },
+  {
+    "file": "865e67f---virtualizationWithScrollContainer.integration.txt",
+    "line": "  11:11  warning  Use locators for test actions rather than page object                       plugin/p-no-actions-on-page",
+    "code": "    await page.goto("
+  },
+  {
+    "file": "8a2b7f4---start-site-flow.txt",
+    "line": "   58:9  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "\t\tawait this.page.click( selectors.button( text ) );"
+  },
+  {
+    "file": "8a2b7f4---start-site-flow.txt",
+    "line": "   58:9  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "\t\tawait this.page.click( selectors.button( text ) );"
+  },
+  {
+    "file": "8a2b7f4---start-site-flow.txt",
+    "line": "   90:9  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "\t\tawait this.page.click( selectors.goalButton( goal ) );"
+  },
+  {
+    "file": "8a2b7f4---start-site-flow.txt",
+    "line": "   58:9  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "\t\tawait this.page.click( selectors.button( text ) );"
+  },
+  {
+    "file": "8a2b7f4---start-site-flow.txt",
+    "line": "   90:9  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "\t\tawait this.page.click( selectors.goalButton( goal ) );"
+  },
+  {
+    "file": "8a2b7f4---start-site-flow.txt",
+    "line": "   58:9  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "\t\tawait this.page.click( selectors.button( text ) );"
+  },
+  {
+    "file": "8a2b7f4---start-site-flow.txt",
+    "line": "   90:9  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "\t\tawait this.page.click( selectors.goalButton( goal ) );"
+  },
+  {
+    "file": "a7f60ce---test-utils.txt",
+    "line": "  55:5   warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "    browser.initialPage.setDefaultTimeout(2000)"
+  },
+  {
+    "file": "ad2a10f---e2e.spec.txt",
+    "line": "  18:11  warning  Use locators for test actions rather than page object                       plugin/p-no-actions-on-page",
+    "code": "    await page.goto(BASE_URI);"
+  },
+  {
+    "file": "ad2a10f---e2e.spec.txt",
+    "line": "  43:11  warning  Use locators for test actions rather than page object                       plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${BASE_URI}/Single.elm`);"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   31:26  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            expect(await intValEleField.getText()).toEqual('1');"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   55:19  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            await saveButton.click();"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   63:26  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            expect(await readEle.getText()).toEqual('3');"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   88:26  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            expect(await ontoOptions[0].getText()).toEqual('The anything ontology');"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   91:19  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            await ontoOptions[0].click();"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "  101:26  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            expect(await resClassOptions[2].getText()).toEqual('Thing');"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "  103:19  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            await resClassOptions[2].click();"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "  126:19  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            await addPropButton.click();"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "  170:19  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            await addPropButton.click();"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "  198:26  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            expect(await options[0].getText()).toEqual('testding');"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "  200:19  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            await options[0].click();"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   31:26  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            expect(await intValEleField.getText()).toEqual('1');"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   45:19  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            await editButton.click();"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   55:19  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            await saveButton.click();"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   63:26  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            expect(await readEle.getText()).toEqual('3');"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   88:26  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            expect(await ontoOptions[0].getText()).toEqual('The anything ontology');"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   31:26  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            expect(await intValEleField.getText()).toEqual('1');"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   45:19  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            await editButton.click();"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   55:19  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            await saveButton.click();"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   63:26  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            expect(await readEle.getText()).toEqual('3');"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   88:26  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            expect(await ontoOptions[0].getText()).toEqual('The anything ontology');"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "   91:19  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            await ontoOptions[0].click();"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "line": "  101:26  warning  Protractor ElementFinder is not awaited                                 plugin/protractor-element-finder-not-awaited",
+    "code": "            expect(await resClassOptions[2].getText()).toEqual('Thing');"
+  },
+  {
+    "file": "b10c14b---app.po.txt",
+    "line": "  12:16  warning  Protractor ElementFinder is not awaited  plugin/protractor-element-finder-not-awaited",
+    "code": "        return element(by.css('app-root span')).getText() as Promise<string>;"
+  },
+  {
+    "file": "b10c14b---app.po.txt",
+    "line": "  12:16  warning  Protractor ElementFinder is not awaited  plugin/protractor-element-finder-not-awaited",
+    "code": "        return element(by.css('app-root span')).getText() as Promise<string>;"
+  },
+  {
+    "file": "bbf5665---pizzeria-menu-page.e2e.spec.txt",
+    "line": "  10:1   warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "jest.setTimeout(10000)"
+  },
+  {
+    "file": "bbf5665---pizzeria-menu-page.e2e.spec.txt",
+    "line": "  31:9   warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "        expect(productsData).toHaveLength(0)"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   42:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${config.employeeUrl}/units/${id}`)"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   59:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#unitInfoTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   64:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#applicationProcessTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   69:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#groupsTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   76:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#calendarTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  125:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#unitDetailsLink.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  165:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#editUnitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  268:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${config.employeeUrl}/units/${unitId}/details`)"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  324:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#closingDateInput.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  329:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#reactDatePickerCloseIcon.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  355:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#checkInvoicedByMunicipality.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  365:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#submitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  480:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.saveButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  502:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  510:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  518:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  529:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await addModal.submitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  539:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  550:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await addModal.submitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  676:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#startPairingButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  711:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#editButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  784:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#acceptButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   42:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${config.employeeUrl}/units/${id}`)"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   59:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#unitInfoTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   64:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#applicationProcessTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   69:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#groupsTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   76:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#calendarTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  125:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#unitDetailsLink.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  165:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#editUnitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  268:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${config.employeeUrl}/units/${unitId}/details`)"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  324:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#closingDateInput.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  329:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#reactDatePickerCloseIcon.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  355:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#checkInvoicedByMunicipality.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  365:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#submitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  480:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.saveButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  502:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  510:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  518:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  529:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await addModal.submitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  539:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  550:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await addModal.submitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  676:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#startPairingButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  711:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#editButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  784:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#acceptButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   42:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${config.employeeUrl}/units/${id}`)"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   59:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#unitInfoTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   64:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#applicationProcessTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   69:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#groupsTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   76:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#calendarTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  125:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#unitDetailsLink.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  165:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#editUnitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  268:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${config.employeeUrl}/units/${unitId}/details`)"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  324:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#closingDateInput.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  329:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#reactDatePickerCloseIcon.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  355:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#checkInvoicedByMunicipality.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  365:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#submitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  480:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.saveButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  502:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  510:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  518:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  529:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await addModal.submitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  539:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  550:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await addModal.submitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  676:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#startPairingButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  711:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#editButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  784:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#acceptButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   42:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${config.employeeUrl}/units/${id}`)"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   59:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#unitInfoTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   64:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#applicationProcessTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   69:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#groupsTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "   76:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#calendarTab.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  125:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#unitDetailsLink.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  165:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#editUnitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  268:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`${config.employeeUrl}/units/${unitId}/details`)"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  324:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#closingDateInput.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  329:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#reactDatePickerCloseIcon.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  355:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#checkInvoicedByMunicipality.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  365:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#submitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  480:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.saveButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  502:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  510:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  518:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  529:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await addModal.submitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  539:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#addButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  550:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await addModal.submitButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  676:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#startPairingButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  711:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#editButton.click()"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "line": "  784:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#acceptButton.click()"
+  },
+  {
+    "file": "e346da0---e2e.spec.txt",
+    "line": "    9:3   warning  Do not use DING timeouts, use waitFor on the element you want to await                                               plugin/pw-wait-for-timeout",
+    "code": "  jest.setTimeout(60000);"
+  },
+  {
+    "file": "e346da0---e2e.spec.txt",
+    "line": "   40:13  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "      await page.goto(\"https://dev.azure.com/sub-page\", {"
+  },
+  {
+    "file": "e346da0---e2e.spec.txt",
+    "line": "   66:13  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "      await page.goto(\"https://dev.azure.com/sub-page\", {"
+  },
+  {
+    "file": "e346da0---e2e.spec.txt",
+    "line": "   70:13  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "      await page.click(\"button\");"
+  },
+  {
+    "file": "e346da0---e2e.spec.txt",
+    "line": "  105:13  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "      await page.goto(\"https://dev.azure.com/sub-page\", {"
+  },
+  {
+    "file": "e346da0---e2e.spec.txt",
+    "line": "  157:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.goto(chromeExtPath, { waitUntil: \"domcontentloaded\" });"
+  },
+  {
+    "file": "e346da0---e2e.spec.txt",
+    "line": "  159:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.click(\"input\");"
+  },
+  {
+    "file": "e346da0---e2e.spec.txt",
+    "line": "  161:11  warning  Use locators for test actions rather than page object                                                                plugin/p-no-actions-on-page",
+    "code": "    await page.click(\"button\");"
+  },
+  {
+    "file": "e4a839a---devtools.test.txt",
+    "line": "  14:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`chrome-extension://${extensionId}/devtools.html`);"
+  },
+  {
+    "file": "e4a839a---devtools.test.txt",
+    "line": "  14:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await page.goto(`chrome-extension://${extensionId}/devtools.html`);"
+  },
+  {
+    "file": "e4a839a---devtools.test.txt",
+    "line": "  24:55  warning  No await on Playwright function                        plugin/pw-no-await",
+    "code": "    await page.$eval('[data-refresh-button]', elem => elem.click());"
+  },
+  {
+    "file": "f6c683b---serverRenderLayout.integration.txt",
+    "line": "   4:1   warning  Do not use DING timeouts, use waitFor on the element you want to await      plugin/pw-wait-for-timeout",
+    "code": "jest.setTimeout(10000);"
+  },
+  {
+    "file": "f6c683b---serverRenderLayout.integration.txt",
+    "line": "  14:11  warning  Use locators for test actions rather than page object                       plugin/p-no-actions-on-page",
+    "code": "    await page.goto('http://localhost:3001/Masonry?deferMount=1');"
+  },
+  {
+    "file": "f6c683b---serverRenderLayout.integration.txt",
+    "line": "  63:11  warning  Use locators for test actions rather than page object                       plugin/p-no-actions-on-page",
+    "code": "    await page.goto("
+  },
+  {
+    "file": "f6c683b---serverRenderLayout.integration.txt",
+    "line": "   4:1   warning  Do not use DING timeouts, use waitFor on the element you want to await      plugin/pw-wait-for-timeout",
+    "code": "jest.setTimeout(10000);"
+  },
+  {
+    "file": "f6c683b---serverRenderLayout.integration.txt",
+    "line": "  14:11  warning  Use locators for test actions rather than page object                       plugin/p-no-actions-on-page",
+    "code": "    await page.goto('http://localhost:3001/Masonry?deferMount=1');"
+  },
+  {
+    "file": "f6c683b---serverRenderLayout.integration.txt",
+    "line": "  63:11  warning  Use locators for test actions rather than page object                       plugin/p-no-actions-on-page",
+    "code": "    await page.goto("
+  },
+  {
+    "file": "fd69513---icon-row-bucket_test.txt",
+    "line": "   67:13  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "      await iconComponent.hover();"
+  },
+  {
+    "file": "ffd1db1---citizen-children.txt",
+    "line": "  90:11  warning  Use locators for test actions rather than page object  plugin/p-no-actions-on-page",
+    "code": "    await this.#consentConfirmButton.click()"
+  }
+]

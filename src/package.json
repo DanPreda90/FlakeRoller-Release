@@ -1,0 +1,22 @@
+{
+  "name": "flakeroller",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npx tsc --lib ES2020 --sourceMap linter-functions.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@babel/parser": "^7.28.0",
+    "@babel/types": "^7.28.2",
+    "csv-parser": "^3.2.0",
+    "eslint": "^9.33.0",
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "@babel/traverse": "^7.28.3",
+    "@types/node": "^24.2.0"
+  }
+}

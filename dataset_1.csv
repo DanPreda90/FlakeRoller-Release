@@ -1,0 +1,23 @@
+project,url,test_dir,commit,LOC,LOTC,framework
+aiid,https://github.com/responsible-ai-collaborative/aiid.git,site/gatsby-site/playwright/e2e,e132322,,,playwright
+wp-calypso,https://github.com/Automattic/wp-calypso.git,test/e2e,1b4fa77,,,playwright
+baseweb,https://github.com/uber/baseweb.git ,src,7190c45,,,playwright
+devtools-frontend,https://github.com/ChromeDevTools/devtools-frontend.git ,test,44fc40e,,,puppeteer
+dotcom-rendering,https://github.com/guardian/dotcom-rendering.git,dotcom-rendering/playwright/tests,f46f8bf,,,playwright
+elem-ing-software,https://github.com/NahuelMendez/elem-ing-software.git,backend/e2e-test,2c929af,,,puppeteer
+elm-select,https://github.com/Confidenceman02/elm-select.git,tests,1954f90,,,playwright
+evanka,https://github.com/espoon-voltti/evaka.git,frontend/src/e2e-test,ee447cf,,,playwright
+fluentui,https://github.com/microsoft/fluentui.git,packages,80318c9,,,playwright
+gestalt,https://github.com/pinterest/gestalt.git,playwright,891a853,,,playwright
+lisk-desktop,https://github.com/LiskHQ/lisk-desktop.git,tests__e2e,372f503,,,playwright
+material-ui,https://github.com/mui/material-ui.git,test,cc5313c,,,playwright
+oppia,https://github.com/oppia/oppia.git,core/tests/puppeteer-acceptance-tests,0f7d947,,,puppeteer
+owncloud-web,https://github.com/owncloud/web.git,tests/e2e/support,d3ca426,,,playwright
+preact-devtools,https://github.com/preactjs/preact-devtools.git,test-e2e/tests,afe0bd6,,,playwright
+server,https://github.com/gotify/server.git,ui/src/tests,751dff4,,,puppeteer
+sourcegraph-public-snapshot,https://github.com/sourcegraph/sourcegraph-public-snapshot.git,client/shared/src,c864f15,,,puppeteer
+uwazi,https://github.com/huridocs/uwazi.git,e2e,f4ca6b1,,,puppeteer
+wellcomecollection,https://github.com/wellcomecollection/wellcomecollection.org.git,playwright/test,507ddd0,,,playwright
+workbench,https://github.com/all-of-us/workbench.git,e2e__e2ev2,fce411b,,,puppeteer
+vibe,https://github.com/mondaycom/vibe.git,packages/testkit,be4f03f,,,playwright
+storybook,https://github.com/storybookjs/storybook.git,code/e2e-tests,e3b728d,,,playwright

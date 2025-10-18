@@ -1,0 +1,72 @@
+[
+  {
+    "file": "035bca9---LearnerDashboardPage.txt",
+    "flaky_line": "    return browser.get(LEARNER_DASHBOARD_URL);",
+    "framework": "Protractor"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "flaky_line": "                await driver.page.click(`.e2e-search-result-tab-${searchType}`)",
+    "framework": "Puppeteer"
+  },
+  {
+    "file": "35343cf---misc.txt",
+    "flaky_line": "    await page.click(`[data-test-resource-name=\"${name}\"]`)",
+    "framework": "Playwright"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "flaky_line": "                await driver.page.goto(driver.sourcegraphBaseUrl + namespaceURL + '/batch-changes/test-batch-change')",
+    "framework": "Puppeteer"
+  },
+  {
+    "file": "b10c14b---app.e2e-spec.txt",
+    "flaky_line": "            await browser.wait(EC.presenceOf(element(by.css('.rm-value'))), 3000,",
+    "framework": "Protractor"
+  },
+  {
+    "file": "b10c14b---app.po.txt",
+    "flaky_line": "        return loader.getHarness(MatSelectHarness.with({ selector: '.select-ontology' }));",
+    "framework": "Protractor"
+  },
+  {
+    "file": "bbffad3---highlight-flamegraph.test.txt",
+    "flaky_line": "\tawait devtools.hover('[data-type=\"flamegraph\"] [data-name=\"Counter\"]');",
+    "framework": "Puppeteer"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "flaky_line": "    await this.firstName.waitUntilVisible()",
+    "framework": "Playwright"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "flaky_line": "    await this.lastName.waitUntilVisible()",
+    "framework": "Playwright"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "flaky_line": "    await this.coefficientCheckbox.waitUntilVisible()",
+    "framework": "Playwright"
+  },
+  {
+    "file": "d7680fa---unit.txt",
+    "flaky_line": "    await this.pinCode.waitUntilVisible()",
+    "framework": "Playwright"
+  },
+  {
+    "file": "e346da0---e2e.spec.txt",
+    "flaky_line": "    nock(\"https://dev.azure.com\", { allowUnmocked: false })",
+    "framework": "Puppeteer"
+  },
+  {
+    "file": "fd69513---icon-row-bucket_test.txt",
+    "flaky_line": "      await bucketIconComponent.hover();",
+    "framework": "Puppeteer"
+  },
+  {
+    "file": "ffd1db1---citizen-children.txt",
+    "flaky_line": "    await this.page.findByDataQa('modal-okBtn').click()",
+    "framework": "Playwright"
+  }
+]

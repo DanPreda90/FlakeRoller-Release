@@ -1,0 +1,77 @@
+[
+  {
+    "file": "1695393---e2e.spec.txt",
+    "line": "  352:5   warning  Do not use implicit timeouts, use waitFor on the element you want to await                                           plugin/pw-wait-for-timeout",
+    "code": "    await page.waitForTimeout(100);"
+  },
+  {
+    "file": "179f51f---utils.txt",
+    "line": "  15:13  warning  No await on Playwright function           plugin/pw-no-await",
+    "code": "            Array.from(document.querySelectorAll(_selector))"
+  },
+  {
+    "file": "309e61d---e2e.test.txt",
+    "line": "   221:17  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                (await driver.page.waitForSelector("
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   674:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-abort-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   944:21  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                    driver.page.click('.test-batches-confirm-close-btn'),"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   674:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-abort-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   674:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-abort-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   651:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-btn')])"
+  },
+  {
+    "file": "406f1db---batches.test.txt",
+    "line": "   674:69  warning  No await on Playwright function                                                                                      plugin/pw-no-await",
+    "code": "                await Promise.all([driver.page.waitForNavigation(), driver.page.click('.test-batches-close-abort-btn')])"
+  },
+  {
+    "file": "b10c14b---app.po.txt",
+    "line": "  12:16  warning  Protractor ElementFinder is not awaited  plugin/protractor-element-finder-not-awaited",
+    "code": "        return element(by.css('app-root span')).getText() as Promise<string>;"
+  },
+  {
+    "file": "b10c14b---app.po.txt",
+    "line": "  12:16  warning  Protractor ElementFinder is not awaited  plugin/protractor-element-finder-not-awaited",
+    "code": "        return element(by.css('app-root span')).getText() as Promise<string>;"
+  }
+]
